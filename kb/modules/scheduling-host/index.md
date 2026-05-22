@@ -81,5 +81,5 @@ This module owns host startup, endpoint wiring, static asset hosting, and UI-to-
 
 ## Quick Validation Commands
 
-- Build host only: `dotnet build Scheduling/AspenTech.Psc.Scheduling.AgentProvider/AspenUnified.SchedulingServices.csproj`
-- Run host locally: `dotnet run --project Scheduling/AspenTech.Psc.Scheduling.AgentProvider/AspenUnified.SchedulingServices.csproj`
+- Build host only: `dotnet build AspenTech.Psc.Scheduling.AgentProvider/AspenUnified.SchedulingServices.csproj`
+- Run host locally: `dotnet run --project AspenTech.Psc.Scheduling.AgentProvider/AspenUnified.SchedulingServices.csproj`

@@ -79,7 +79,7 @@ This module covers UI composition, view-level behavior, permission-gated interac
 
 ## Quick Validation Commands
 
-- Install dependencies: `cd Scheduling/AspenTech.Psc.Scheduling.AgentProvider/UI && npm install`
+- Install dependencies: `cd AspenTech.Psc.Scheduling.AgentProvider/UI && npm install`
 - Dev server: `npm run start`
 - Development bundle once: `npm run build:dev-no-watch`
 - Production bundle: `npm run build:prod`

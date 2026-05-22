@@ -74,5 +74,5 @@ This module covers administrative configuration surfaces and release/runtime man
 
 ## Quick Validation Commands
 
-- Build admin agent: `dotnet build Scheduling/SchedulingAdmin/AspenTech.Psc.SchedulingModel.AdminAgent/AspenTech.Psc.SchedulingModel.AdminAgent.csproj`
-- Command help check: `dotnet run --project Scheduling/SchedulingAdmin/AspenTech.Psc.SchedulingModel.AdminAgent/AspenTech.Psc.SchedulingModel.AdminAgent.csproj -- --help`
+- Build admin agent: `dotnet build SchedulingAdmin/AspenTech.Psc.SchedulingModel.AdminAgent/AspenTech.Psc.SchedulingModel.AdminAgent.csproj`
+- Command help check: `dotnet run --project SchedulingAdmin/AspenTech.Psc.SchedulingModel.AdminAgent/AspenTech.Psc.SchedulingModel.AdminAgent.csproj -- --help`

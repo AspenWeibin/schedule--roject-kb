@@ -99,8 +99,8 @@ Use Scheduling Model as a layered backend capability with three high-value child
 
 ## Quick Validation Commands
 
-- Build SchedulingModel solution area: `dotnet build Scheduling/SchedulingModel/AspenTech.Psc.SchedulingModel.Workspace/AspenTech.Psc.SchedulingModel.Workspace.csproj`
-- Run focused tests (example): `dotnet test Scheduling/X_SchedulingTests/SchedulingSpecFlowTests/SchedulingAgentSpecFlowTests.csproj`
+- Build SchedulingModel solution area: `dotnet build SchedulingModel/AspenTech.Psc.SchedulingModel.Workspace/AspenTech.Psc.SchedulingModel.Workspace.csproj`
+- Run focused tests (example): `dotnet test X_SchedulingTests/SchedulingSpecFlowTests/SchedulingAgentSpecFlowTests.csproj`
 
 ## Related Knowledge
 

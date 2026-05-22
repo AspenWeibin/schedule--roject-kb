@@ -72,8 +72,8 @@ This module owns optimization loops, horizon strategies, simulation boundaries, 
 
 ## Quick Validation Commands
 
-- Build optimizer agent: `dotnet build Scheduling/ScheduleOptimizer/AspenTech.Psc.ScheduleOptimizer.Agent/AspenTech.Psc.ScheduleOptimizer.Agent.csproj`
-- Run optimizer tests: `dotnet test Scheduling/X_SchedulingTests/ScheduleOptimizerUnitTests/ScheduleOptimizerUnitTests.csproj`
+- Build optimizer agent: `dotnet build ScheduleOptimizer/AspenTech.Psc.ScheduleOptimizer.Agent/AspenTech.Psc.ScheduleOptimizer.Agent.csproj`
+- Run optimizer tests: `dotnet test X_SchedulingTests/ScheduleOptimizerUnitTests/ScheduleOptimizerUnitTests.csproj`
 
 ## Related Knowledge
 
