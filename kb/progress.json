@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-05-22T03:59:59.997Z",
+  "kb": "scheduling",
+  "status_values": [
+    "todo",
+    "in-progress",
+    "done",
+    "skip"
+  ],
+  "summary": {
+    "total_entries": 36,
+    "done": 28,
+    "in_progress": 3,
+    "todo": 5,
+    "skip": 0,
+    "completion_percent": 82
+  },
+  "entries": [
+    {
+      "id": "page-readme",
+      "type": "page",
+      "path": ".github/kb/README.md",
+      "area": "overview",
+      "status": "done",
+      "notes": "Root navigation aligned to Aura structure",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "page-welcome",
+      "type": "page",
+      "path": ".github/kb/welcome.md",
+      "area": "overview",
+      "status": "done",
+      "notes": "Entry page and read order created",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "page-toc",
+      "type": "page",
+      "path": ".github/kb/table-of-contents.md",
+      "area": "overview",
+      "status": "done",
+      "notes": "Top-level logical structure completed",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "page-project-map",
+      "type": "page",
+      "path": ".github/kb/project-map.md",
+      "area": "overview",
+      "status": "done",
+      "notes": "Module ownership map completed",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "page-how-to-use",
+      "type": "page",
+      "path": ".github/kb/how-to-use.md",
+      "area": "overview",
+      "status": "done",
+      "notes": "Quick start and FAQ path completed",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "module-index",
+      "type": "page",
+      "path": ".github/kb/modules/index.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Modules navigation hub completed",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "module-host",
+      "type": "page",
+      "path": ".github/kb/modules/scheduling-host/index.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Deepened with request chain, failure checklist, and contract hotspots",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "module-ui",
+      "type": "page",
+      "path": ".github/kb/modules/scheduling-ui/index.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Deepened with feature slices, runtime chain, and triage checklist",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "module-model",
+      "type": "page",
+      "path": ".github/kb/modules/scheduling-model/index.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Deepened with API family map, cross-layer chain, and failure checklist",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "module-optimizer",
+      "type": "page",
+      "path": ".github/kb/modules/schedule-optimizer/index.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Deepened with execution lifecycle and coupling matrix",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "module-admin",
+      "type": "page",
+      "path": ".github/kb/modules/scheduling-admin/index.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Deepened with dual run-mode matrix and command/API chain",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "patterns-index",
+      "type": "page",
+      "path": ".github/kb/patterns/index.md",
+      "area": "patterns",
+      "status": "done",
+      "notes": "Patterns became canonical entry",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "patterns-frontend",
+      "type": "page",
+      "path": ".github/kb/patterns/frontend-fix-patterns.md",
+      "area": "patterns",
+      "status": "done",
+      "notes": "Migrated from defects and retained traceability",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "patterns-backend",
+      "type": "page",
+      "path": ".github/kb/patterns/backend-fix-patterns.md",
+      "area": "patterns",
+      "status": "done",
+      "notes": "Migrated from defects and retained traceability",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "flows-index",
+      "type": "page",
+      "path": ".github/kb/flows/index.md",
+      "area": "flows",
+      "status": "in-progress",
+      "notes": "Index ready, detailed flow docs pending",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "runbooks-index",
+      "type": "page",
+      "path": ".github/kb/runbooks/index.md",
+      "area": "runbooks",
+      "status": "in-progress",
+      "notes": "Index ready, runbook deep pages pending",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "troubleshooting-index",
+      "type": "page",
+      "path": ".github/kb/troubleshooting/index.md",
+      "area": "troubleshooting",
+      "status": "in-progress",
+      "notes": "Index ready, troubleshooting deep pages pending",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "defects-index-compat",
+      "type": "page",
+      "path": ".github/kb/defects/index.md",
+      "area": "compatibility",
+      "status": "done",
+      "notes": "Legacy compatibility entry retained",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "defects-frontend-compat",
+      "type": "page",
+      "path": ".github/kb/defects/frontend-fix-patterns.md",
+      "area": "compatibility",
+      "status": "done",
+      "notes": "Legacy file retained with canonical pointer",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "defects-backend-compat",
+      "type": "page",
+      "path": ".github/kb/defects/backend-fix-patterns.md",
+      "area": "compatibility",
+      "status": "done",
+      "notes": "Legacy file retained with canonical pointer",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "defect-95415",
+      "type": "defect",
+      "defect_id": "95415",
+      "changeset": "C241765",
+      "area": "patterns",
+      "status": "done",
+      "notes": "Covered in frontend and backend patterns pages",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "defect-102167",
+      "type": "defect",
+      "defect_id": "102167",
+      "changeset": "C241756",
+      "area": "patterns",
+      "status": "done",
+      "notes": "Covered in backend patterns page",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "defect-105951",
+      "type": "defect",
+      "defect_id": "105951",
+      "changeset": "C241741",
+      "area": "patterns",
+      "status": "done",
+      "notes": "Covered in backend patterns page",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "defect-105456",
+      "type": "defect",
+      "defect_id": "105456",
+      "changeset": "C241727",
+      "area": "patterns",
+      "status": "done",
+      "notes": "Covered in frontend patterns page",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "todo-flow-schedule-creation",
+      "type": "planned-page",
+      "path": ".github/kb/flows/schedule-creation-flow.md",
+      "area": "flows",
+      "status": "todo",
+      "notes": "Need end-to-end UI to host to model path",
+      "updated_at": null
+    },
+    {
+      "id": "todo-runbook-common-tasks",
+      "type": "planned-page",
+      "path": ".github/kb/runbooks/common-tasks.md",
+      "area": "runbooks",
+      "status": "todo",
+      "notes": "Local build and validate baseline",
+      "updated_at": null
+    },
+    {
+      "id": "todo-runbook-test-validate",
+      "type": "planned-page",
+      "path": ".github/kb/runbooks/test-and-validate.md",
+      "area": "runbooks",
+      "status": "todo",
+      "notes": "Test matrix and smoke checklist",
+      "updated_at": null
+    },
+    {
+      "id": "todo-troubleshooting-ui-host",
+      "type": "planned-page",
+      "path": ".github/kb/troubleshooting/ui-host-integration.md",
+      "area": "troubleshooting",
+      "status": "todo",
+      "notes": "UI bundle and host startup issue routing",
+      "updated_at": null
+    },
+    {
+      "id": "todo-troubleshooting-build-runtime",
+      "type": "planned-page",
+      "path": ".github/kb/troubleshooting/build-and-runtime.md",
+      "area": "troubleshooting",
+      "status": "todo",
+      "notes": "Build/runtime failure decision tree",
+      "updated_at": null
+    },
+    {
+      "id": "todo-module-host-request-map",
+      "type": "page",
+      "path": ".github/kb/modules/scheduling-host/request-map.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Initial host request map created",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "todo-module-ui-screen-map",
+      "type": "page",
+      "path": ".github/kb/modules/scheduling-ui/screen-and-service-map.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Initial UI screen and service map created",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "todo-module-model-api-family-map",
+      "type": "page",
+      "path": ".github/kb/modules/scheduling-model/api-family-map.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Initial model API family map created",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "module-model-reconciliation-layer",
+      "type": "page",
+      "path": ".github/kb/modules/scheduling-model/reconciliation-layer.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Model reconciliation layer page aligned to Aura layering",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "module-model-shared-foundation-layer",
+      "type": "page",
+      "path": ".github/kb/modules/scheduling-model/shared-foundation-layer.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Model shared foundation layer page aligned to Aura layering",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "todo-module-optimizer-lifecycle",
+      "type": "page",
+      "path": ".github/kb/modules/schedule-optimizer/job-lifecycle.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Initial optimizer job lifecycle page created",
+      "updated_at": "2026-05-22"
+    },
+    {
+      "id": "todo-module-admin-command-matrix",
+      "type": "page",
+      "path": ".github/kb/modules/scheduling-admin/command-and-api-matrix.md",
+      "area": "modules",
+      "status": "done",
+      "notes": "Initial admin command and API matrix page created",
+      "updated_at": "2026-05-22"
+    }
+  ]
+}
